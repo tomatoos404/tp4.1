@@ -1,0 +1,71 @@
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        
+        .divD {
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .button {
+            padding: 10px 15px;
+            font-size: 16px;
+        }
+        
+        #resetButton{
+            cursor: pointer;
+            height: 50px;
+            background-color: #607D8B;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        
+        /* Styles pour Méthode 2 - Au clic */
+        #Methode2 {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        #Methode2:hover {
+            transform: scale(1.05);
+        }
+        
+        .clicked {
+            background-color: #ff5722 ;
+        }
+        
+        /* Styles pour Méthode 3 - Au survol */
+        #Methode3 {
+            background-color: #2196F3;
+            color: white;
+        }
+        
+        .survole {
+            background-color: #9C27B0 ;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        
+        /* Styles pour Méthode 4 - Au clavier */
+        #Methode4 {
+            background-color: #FF9800;
+            color: white;
+        }
+        
+        #Methode4:focus {
+            outline: 3px solid #333;
+        }
+        
+        .compteur {
+            display: inline-block;
+            background: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            color: #333;
+            font-weight: bold;
+        }
