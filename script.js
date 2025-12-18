@@ -4,7 +4,10 @@ var compteur3 = 0;
 
 // remettre la div survole
 var resetButton = document.getElementById("button");
-resetButton.addEventListener("click", RemettreLaDivSurvole);
+resetButton.addEventListener("click", function() {
+    var maDiv3 = document.getElementById("Methode3");
+    maDiv3.style.display = "block";
+});
 
 
 
@@ -40,11 +43,6 @@ function UneProcedureQuiSurvole(evenement) {
         // evenement.target.style.opacity = "50%";
     }
 }
-function RemettreLaDivSurvole(evenement) {
-    if (compteur2 > 5){
-    evenement.MaDiv3.style.display = "block";
-    }
-}
 
 // Fonction pour le survol (Méthode 3) - sortie
  function UneProcedureQuiSortDuSurvol(evenement) {
@@ -61,3 +59,4 @@ function UneProcedureQuiEcrit(evenement) {
 // Afficher quelle touche a été pressée
     console.log("Touche pressée : " + evenement.key);
     }
+
